@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de etiquetas</title>
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+<body>
+    <main>
+        <header id="hprincipal">
+            <div class="logo"></div>
+            <h1>Lista de etiquetas</h1>
+        </header>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Estructurales</a></li>
+                <li><a class="activo" href="multimedia.html">Multimedia</a></li>
+                <li><a href="control.html">Control</a></li>
+            </ul>
+        </nav>
+        <div id="contenedor_principal">
+            <!--Estructura de la tabla-->
+            <table>
+                <caption>Etiquetas multimedia</caption>
+                <thead> <!--cabecera de la tabla-->
+                    <tr> <!--Fila de la tabla en la cabecera <tr>-->
+                        <th>Etiqueta</th> <!--Columna de la tabla en la cabecera <th>-->
+                        <th>Descripcion</th>
+                        <th>Propiedades</th>  
+                        <th>Ejemplo</th> 
+                    </tr>
+                </thead>
+                <tbody> <!--Cuerpo de la tabla <tbody>-->
+                    <tr> <!--Estructura para representar filas <tr> (n-repeat)-->
+                        <td> 
+                            < audio controls>
+                            <br>
+                            < source src="horse.ogg" type="audio.ogg">
+                            <br>
+                            < source src="horse.mp3" type="audio/mpeg">
+                            <br>
+                            Your browser does not support the audio element.
+                            <br>
+                            </audio>                                                         
+                        </td><!--Estructura para representar columnas <td>-->
+                        <td>
+                            <p>
+                                Before HTML:5, audio files could only be played in a browser with a plug-in (like flash). The HTML 5 <b>< audio</b> element specifies a standart way to embed audio in a web page.
+                            </p>                            
+                        </td>
+
+                        <td>
+                            <p><b>autoplay: </b> un atributo booleano; si se especifica.</p>
+                            <p><b>autobuffer:</b> un atributo booleano; si se especifica, el.</p>
+                        </td>                        
+
+                        <td>
+                            <audio controls>
+                            <source src="assets/horse.ogg" type="audio.ogg">
+                            <source src="assets/horse.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                            </audio>                             
+                        </td>
+
+                    </tr>
+
+                    <tr>
+                        <td> < video></td>
+                        <td>
+                             Permite insertar videos directamente en una página web sin necesidad de complementos externos.
+                        </td>
+                    <td>
+                            controls: muestra los controles.<br>
+                            autoplay: inicia automáticamente.<br>
+                            loop: reproduce en bucle.<br>
+                            width / height: define el tamaño del video.
+                    </td>
+                    <td>
+                        <video width="200" controls>
+                            <source src="assets/movie.mp4" type="video/mp4">
+                            <source src="assets/movie.ogg" type="video/ogg">
+                            Your browser does not support the video tag.
+                        </video>
+                    </td>
+                </tr>
+
+
+                <tr>
+                    <td> < img></td>
+                    <td>
+                        Inserta una imagen en el documento HTML.
+                    </td>
+                    
+                    <td>
+                        src: ruta de la imagen.<br>
+                        alt: texto alternativo.<br>
+                        width / height: tamaño de la imagen.
+                    </td>
+                    
+                    <td>
+                        <img src="assets/logo.png" alt="Ejemplo de imagen" width="150">
+                    </td>
+</tr>
+
+                </tbody>
+            </table>
+            <!--Finaliza-->
+        </div>
+        <footer id="fprincipal">
+            <div>Todos los derechos reservados por el SENA</div>
+        </footer>
+    </main>
+</body>
+</html>

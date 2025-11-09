@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de etiquetas</title>
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+<body>
+    <main>
+        <header id="hprincipal">
+            <div class="logo"></div>
+            <h1>Lista de etiquetas</h1>
+        </header>
+        <nav class="menu">
+            <ul>
+                <li><a class="activo" href="index.html">Estructurales</a></li>
+                <li><a href="multimedia.html">Multimedia</a></li>
+                <li><a href="control.html">Control</a></li>
+            </ul>
+        </nav>
+        <div id="contenedor_principal">
+            <!--Estructura de la tabla-->
+            <table>
+                <caption>Etiquetas estructurales</caption>
+                <thead> <!--cabecera de la tabla-->
+                    <tr> <!--Fila de la tabla en la cabecera <tr>-->
+                        <th>Etiqueta</th> <!--Columna de la tabla en la cabecera <th>-->
+                        <th>Descripcion</th>
+                        <th>Propiedades</th>  
+                        <th>Ejemplo</th> 
+                    </tr>
+
+
+                </thead>
+                <tbody> <!--Cuerpo de la tabla <tbody>-->
+                    <tr> <!--Estructura para representar filas <tr> (n-repeat)-->
+                        <td> a </td><!--Estructura para representar columnas <td>-->
+                        <td>link</td>
+                        <td>Propiedades href</td>
+                        <td>.....</td>
+                    </tr>
+
+                    <tr>
+                        <td>< header> </td>
+                        <td>Define el encabezado de una página o sección. Suele contener logotipos, menús o títulos principales.</td>
+                        <td>No posee atributos específicos obligatorios, pero puede incluir <b>id</b> o <b>class</b>.</td>
+                        <td>
+                            <header>
+                                <h1>Encabezado principal</h1>
+                            </header>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td> < nav> </td>
+                        <td>Se utiliza para agrupar los enlaces de navegación principales del sitio web.</td>
+                        <td>No tiene atributos específicos, pero puede tener <b>class</b> o <b>id</b> para aplicar estilos CSS.</td>
+                        <td>
+                            <nav>
+                                <a href="#">Inicio</a> |
+                                <a href="#">Servicios</a> |
+                                <a href="#">Contacto</a>
+                            </nav>
+                        </td>
+                    </tr>
+ 
+                    <tr>
+                        <td> < section> </td>
+                        <td>Representa una sección temática dentro de un documento, agrupando contenido relacionado.</td>
+                        <td>Puedes usar <b>id</b> para identificar secciones específicas o aplicar estilos.</td>
+                        <td>
+                            <section>
+                                <h2>Noticias recientes</h2>
+                                <p>Contenido de la sección.</p>
+                            </section>
+                        </td>
+                    </tr>        
+                    
+                    
+                    <tr>
+                        <td> < article> </td>
+                        <td>Representa un contenido independiente que podría distribuirse o reutilizarse, como una noticia o publicación.</td>
+                        <td>Puedes usar <b>id</b> o <b>class</b> para aplicar estilos o identificar artículos.</td>
+                        <td>
+                            <article>
+                                <h2>Artículo destacado</h2>
+                                <p>Este es un ejemplo de contenido dentro de un artículo.</p>
+                            </article>
+                        </td>
+                    </tr> 
+
+
+
+
+                    <tr>
+                        <td> < aside> </td>
+                        <td>Contiene información complementaria al contenido principal, como enlaces, anuncios o notas.</td>
+                        <td><b>id</b>, <b>class</b></td>
+                        <td>
+                            <aside>
+                                <p>Publicidad o información adicional.</p>
+                            </aside>
+                        </td>
+                    </tr> 
+
+
+
+                    <tr>
+                        <td> < footer> </td>
+                        <td>Define el pie de página de una sección o del documento completo. Suele contener derechos de autor o enlaces de contacto.</td>
+                        <td><b>id</b>, <b>class</b></td>
+                        <td>
+                            <footer>
+                                <p>&copy; 2025 Mi sitio web</p>
+                            </footer>
+                        </td>
+                    </tr> 
+                    
+                    
+
+                </tbody>
+            </table>
+            <!--Finaliza-->
+        </div>
+        <footer id="fprincipal">
+            <div>Todos los derechos reservados por el SENA</div>
+        </footer>
+    </main>
+</body>
+</html>

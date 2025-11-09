@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de etiquetas</title>
+    <link rel="stylesheet" href="css/tema.css">
+</head>
+<body>
+    <main>
+        <header id="hprincipal">
+            <div class="logo"></div>
+            <h1>Lista de etiquetas</h1>
+        </header>
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Estructurales</a></li>
+                <li><a href="multimedia.html">Multimedia</a></li>
+                <li><a class="activo" href="index.html">Control</a></li>
+            </ul>
+        </nav>
+        <div id="contenedor_principal">
+            <!--Estructura de la tabla-->
+            <table>
+                <caption>Etiquetas estructurales</caption>
+                <thead> <!--cabecera de la tabla-->
+                    <tr> <!--Fila de la tabla en la cabecera <tr>-->
+                        <th>Etiqueta</th> <!--Columna de la tabla en la cabecera <th>-->
+                        <th>Descripcion</th>
+                        <th>Propiedades</th>  
+                        <th>Ejemplo</th> 
+                    </tr>
+                </thead>
+                <tbody> <!--Cuerpo de la tabla <tbody>-->
+                    <tr> <!--Estructura para representar filas <tr> (n-repeat)-->
+                        <td>form</td><!--Estructura para representar columnas <td>-->
+                        <td>Crea un formulario para enviar información al servidor.</td>
+                        <td>action, method</td>
+                        <td>
+                            <form action="#" method="post">
+                                <input type="text" placeholder="Tu nombre">
+                                <button type="submit">Enviar</button>
+                            </form>
+                        </td>
+                    </tr>
+
+                    <tr> <!--Estructura para representar filas <tr> (n-repeat)-->
+                        <td>input</td><!--Estructura para representar columnas <td>-->
+                        <td>Permite introducir datos como texto, número, correo, etc.</td>
+                        <td>type, name, value, placeholder</td>
+                        <td>
+                        <input type="email" placeholder="ejemplo@correo.com">
+                        </td>
+                    </tr>
+
+
+                    <tr> <!--Estructura para representar filas <tr> (n-repeat)-->
+                        <td>textarea</td><!--Estructura para representar columnas <td>-->
+                        <td>Área para escribir texto largo, como comentarios o mensajes.</td>
+                        <td><b>name</b>, <b>rows</b>, <b>cols</b>, <b>placeholder</b></td>
+                        <td>
+                        <textarea rows="3" cols="25" placeholder="Escribe tu mensaje..."></textarea>
+                        </td>
+                    </tr>
+
+                    <tr> <!--Estructura para representar filas <tr> (n-repeat)-->
+                        <td>button</td><!--Estructura para representar columnas <td>-->
+                        <td>Crea un botón interactivo dentro o fuera del formulario.</td>
+                        <td><b>type</b>, <b>name</b>, <b>value</b>></td>
+                        <td>
+                        <button type="button">Haz clic aquí</button>
+                        </td>
+                    </tr>
+
+                    <tr> <!--Estructura para representar filas <tr> (n-repeat)-->
+                        <td>select</td><!--Estructura para representar columnas <td>-->
+                        <td>Crea una lista desplegable con varias opciones.</td>
+                        <td><b>name</b>, <b>value</b>, <b>selected</b></td>
+                        <td>
+                        <select name="pais">
+                            <option>Colombia</option>
+                            <option>México</option>
+                            <option>Perú</option>
+                        </select>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <!--Finaliza-->
+        </div>
+        <footer id="fprincipal">
+            <div>Todos los derechos reservados por el SENA</div>
+        </footer>
+    </main>
+</body>
+</html>
